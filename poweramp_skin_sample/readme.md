@@ -33,6 +33,23 @@
 - The sample skin now has Blended and Blended Lists options with the template styles derived from the Poweramp ones, see
   [values/sample_skin_blended.xml](src/main/res/values/sample_skin_blended.xml)
 
+###### Transport buttons fit the available width
+
+- The main screen Play/Pause, track and category buttons now shrink together when their row doesn't fit, e.g. in
+  small landscape, split-screen and car launcher windows. `layout_maxWidth`/`layout_maxHeight` stay the largest size
+- `waveseek_layout` is now a `TransportFastLayout`, a FastLayout with the new child attributes
+  `layout_fitGroup="horizontal"` and `layout_fitMinSize` (the size a button isn't shrunk below). They are set in the
+  Poweramp `TopPlay`, `TopPause`, `TopSmallButton`, `TopMediumButton`, `TopPlay_scene_playing` and
+  `TopPauseMoreButtons_scene_playing` styles. Skins deriving their button styles from these get it automatically
+- Without Pro Buttons, the elapsed and duration labels next to Play take part in the fit. Play button shrinks to leave them
+  room
+- A button hidden by a transparent drawable or `android:visibility="invisible"` still takes its place in the row
+  and makes the other buttons smaller. Use `android:visibility="gone"` for it
+- The reduced button sizes for landscape windows, added in build 1032, are removed: `TopPlay_maxSize`,
+  `TopMediumButton_size`, `TopSmallButton_size` and the related dimens have their previous values again
+- See `TransportFastLayoutLP` in [attrs-player-widgets.xml](/poweramp_skin_sdk/reference_resources/values/attrs-player-widgets.xml)
+  for the reference
+
 ##### Build 1035
 
 ###### Blended
