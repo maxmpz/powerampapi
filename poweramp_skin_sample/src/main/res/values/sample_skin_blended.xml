@@ -23,7 +23,12 @@
 	     options. Add those if your skin has such options.
 
 	     NOTE: Blended is for portrait only, and it's the skin which shouldn't apply it in landscape. Here the option style is
-	     SampleSkin_Blended, which is empty in values-land/sample_skin_blended.xml -->
+	     SampleSkin_Blended, which is empty in values-land/sample_skin_blended.xml.
+	     Poweramp uses the portrait resources for landscape windows narrower than 1.4:1 (split screen, foldable inner screens,
+	     4:3 tablets), so this portrait style applies there too.
+
+	     NOTE: keep TopListWidget pointing to a listSubstyle derived from Blended_ListSubstyle as the final value. If an option
+	     applied later or a globalOptions mapping replaces it, the Blended cover gets zero height -->
 	<style name="SampleSkin_Blended_Base" parent="com.maxmpz.audioplayer:ActivityTheme_White_BlendedLayout">
 		<item name="com.maxmpz.audioplayer:TopListWidget">@style/SampleSkin_Blended_TopListWidget</item>
 		<item name="com.maxmpz.audioplayer:ItemTrackAAImage_scene_aa">@style/SampleSkin_Blended_ItemTrackAAImage_scene_aa</item>

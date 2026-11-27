@@ -33,6 +33,15 @@
 - The sample skin now has Blended and Blended Lists options with the template styles derived from the Poweramp ones, see
   [values/sample_skin_blended.xml](src/main/res/values/sample_skin_blended.xml)
 
+###### Blended in skins
+
+- Poweramp no longer recreates the main screen over and over when a skin's Blended styles don't match the window shape
+- Poweramp uses the portrait resources for landscape windows narrower than 1.4:1 (split screen, foldable inner screens,
+  4:3 tablets), so the skin's portrait Blended style applies there too
+- The Blended style must end with a `TopListWidget` whose `listSubstyle` derives from `Blended_ListSubstyle`. If an option
+  applied later or a `globalOptions` mapping replaces it while the Blended appearance is applied, the Blended cover gets
+  zero height
+
 ###### Transport buttons fit the available width
 
 - The main screen Play/Pause, track and category buttons now shrink together when their row doesn't fit, e.g. in
