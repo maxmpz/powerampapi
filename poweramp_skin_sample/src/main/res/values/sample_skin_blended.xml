@@ -24,8 +24,9 @@
 
 	     NOTE: Blended is for portrait only, and it's the skin which shouldn't apply it in landscape. Here the option style is
 	     SampleSkin_Blended, which is empty in values-land/sample_skin_blended.xml.
-	     Poweramp uses the portrait resources for landscape windows narrower than 1.4:1 (split screen, foldable inner screens,
-	     4:3 tablets), so this portrait style applies there too.
+	     On Android 7 and later, Poweramp uses the portrait resources for landscape windows narrower than 1.4:1 (split screen,
+	     foldable inner screens, 4:3 tablets), so this portrait style applies there too. Before Android 7 a landscape 4:3
+	     tablet still gets values-land.
 
 	     NOTE: keep TopListWidget pointing to a listSubstyle derived from Blended_ListSubstyle as the final value. If an option
 	     applied later or a globalOptions mapping replaces it, the Blended cover gets zero height -->

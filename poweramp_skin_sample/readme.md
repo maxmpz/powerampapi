@@ -36,8 +36,9 @@
 ###### Blended in skins
 
 - Poweramp no longer recreates the main screen over and over when a skin's Blended styles don't match the window shape
-- Poweramp uses the portrait resources for landscape windows narrower than 1.4:1 (split screen, foldable inner screens,
-  4:3 tablets), so the skin's portrait Blended style applies there too
+- On Android 7 and later, Poweramp uses the portrait resources for landscape windows narrower than 1.4:1 (split screen,
+  foldable inner screens, 4:3 tablets), so the skin's portrait Blended style applies there too. Before Android 7 a
+  landscape 4:3 tablet still gets the skin's `values-land` styles
 - The Blended style must end with a `TopListWidget` whose `listSubstyle` derives from `Blended_ListSubstyle`. If an option
   applied later or a `globalOptions` mapping replaces it while the Blended appearance is applied, the Blended cover gets
   zero height
