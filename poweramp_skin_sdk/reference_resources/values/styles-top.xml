@@ -396,6 +396,8 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 		<item name="android:layout_width">28dp</item>
 		<item name="android:layout_height">28dp</item><!-- NOTE: some intermediate size, so we animate to it with some zoom -->
 		<item name="android:layout_gravity">center</item>
+		<item name="layout_fitGroup">horizontal</item>
+		<item name="layout_fitMinSize">50dp</item>
 		<item name="android:scaleX">1.75</item>
 		<item name="android:scaleY">1.75</item>
 		<item name="android:visibility">invisible</item>
@@ -439,6 +441,8 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 		<item name="layout_maxHeight">@dimen/TopPlay_maxSize</item>
 		<item name="android:layout_height">match_parent</item>
 		<item name="layout_matchDimension">widthToHeight</item>
+		<item name="layout_fitGroup">horizontal</item>
+		<item name="layout_fitMinSize">50dp</item>
 		
 		<item name="android:layout_gravity">center</item>
 		<item name="android:clickable">true</item>
@@ -462,6 +466,8 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 		<item name="android:layout_width">50dp</item><!-- REVISIT: dimen? -->
 		<item name="android:layout_height">50dp</item>
 		<item name="android:layout_gravity">center</item>
+		<item name="layout_fitGroup">horizontal</item>
+		<item name="layout_fitMinSize">50dp</item>
 		<item name="android:visibility">invisible</item>
 		<item name="scale">0.75</item>
 	</style>
@@ -480,6 +486,8 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 		<!-- Provide some width => important for scenes as without layout_width scene won't apply layout params -->
 		<item name="android:layout_width">0dp</item>
 		<item name="layout_matchDimension">widthToHeight</item>
+		<item name="layout_fitGroup">horizontal</item>
+		<item name="layout_fitMinSize">34dp</item>
 		
 		<item name="android:layout_gravity">center_vertical</item>
 		<item name="android:clickable">true</item>
@@ -501,6 +509,8 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 		<!-- Provide some width => important for scenes as without layout_width scene won't apply layout params -->
 		<item name="android:layout_width">0dp</item>
 		<item name="layout_matchDimension">widthToHeight</item>
+		<item name="layout_fitGroup">horizontal</item>
+		<item name="layout_fitMinSize">37dp</item>
 				
 		<item name="android:layout_gravity">center_vertical</item>
 		<item name="android:clickable">true</item>
@@ -637,6 +647,8 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 		<item name="android:layout_width">0dp</item><!-- Needed so Scene detects this view has layout params -->
 		<item name="android:layout_height">match_parent</item>
 		<item name="android:layout_gravity">center</item>
+		<item name="layout_fitGroup">horizontal</item>
+		<item name="layout_fitMinSize">50dp</item>
 		<item name="scale">1</item>		
 		<item name="android:visibility">visible</item>
 		<item name="jumpVisibility">true</item>

@@ -127,7 +127,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 	<!-- waveseek_layout -->
 	<!-- NOTE: a layout for the waveseek is needed so the waveseek can be centered vertically between sub aa buttons
 	     and nav bar + have max height -->
-	<com.maxmpz.widget.base.FastLayout android:id="@+id/waveseek_layout"
+	<com.maxmpz.widget.base.TransportFastLayout android:id="@+id/waveseek_layout"
 		style="?TopWaveseekLayout"
 	>
 	 	<com.maxmpz.widget.player.Waveseek android:id="@+id/waveseek"
@@ -237,7 +237,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 		<!-- track_duration -->
 
 
-	</com.maxmpz.widget.base.FastLayout>
+	</com.maxmpz.widget.base.TransportFastLayout>
 	<!-- waveseek_layout -->
 	<!-- Override default scene to dynamic. This is needed only for smooth sub_aa 1<->2lines transition in edit mode -->
 	<SceneParams w:scene="defaultScene"

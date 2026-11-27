@@ -41,6 +41,9 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 	</style>
 
 	<style name="ItemTrackMenu" parent="BlackListMenu">
+		<!-- NOTE: this replaces the base ItemTrackMenu, so its items are repeated here -->
+		<item name="android:longClickable">true</item>
+		<item name="android:outlineProvider">none</item>
 		<!-- We don't want menu to fly from left AA position to right position within row on landscape.
 		     Instead let it fly shorter path to xx% -->
 		<item name="layout_attachRight">30%</item>

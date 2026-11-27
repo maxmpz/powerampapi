@@ -46,8 +46,10 @@
 
     <!-- More of the image color in the list background, as the header image fades into it -->
     <style name="ActivityTheme_White_MilkViewEffect_BlendedLists" parent="ActivityTheme_White_MilkViewEffect_List">
-        <item name="aaBlurPinLight">0.8</item>
-        <item name="aaBlurLighten">0.65</item>
+        <!-- A light colored blur of the image in place of the pin light, which turns many images gray -->
+        <item name="aaBlurTint">0.76</item>
+        <item name="aaBlurLighten">0.78</item>
+        <item name="aaBlurScaleSize">32</item><!-- More image detail than 8 of the list, so the blur shows its shapes -->
     </style>
     <style name="ActivityTheme_Black_MilkViewEffect_BlendedLists" parent="ActivityTheme_Black_MilkViewEffect_List">
         <item name="aaBlurIntensity">.3</item>

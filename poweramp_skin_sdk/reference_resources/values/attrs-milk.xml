@@ -93,6 +93,10 @@
 		<attr name="aaBlurScaleSize"/>
 		<!-- PinLight effect value. Applied if >= 0f, default is -1f -->
 		<attr name="aaBlurPinLight"/>
+		<!-- Tint effect value. [0..1] range, applied in place of aaBlurPinLight if >= 0f, default is -1f.
+		     The Album Art luma is mapped into aaBlurTint..aaBlurDarken, keeping the blurred image visible, and its color
+		     (aaBlurSaturation) is added on top. E.g. 0.76 gives a light colored blur for dark text -->
+		<attr name="aaBlurTint" format="float"/>
 		<!-- Lighten value. [0..1] range, 0 - no change, 1 - lighter. Default is 0
 		     This basically lightens first the darker colors -->
 		<attr name="aaBlurLighten"/>

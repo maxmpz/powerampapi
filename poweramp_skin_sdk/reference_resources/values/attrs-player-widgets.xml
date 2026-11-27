@@ -265,6 +265,41 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 		<attr name="android:layout_marginBottom"/>
 	</declare-styleable>
 
+	<!-- Child attributes of TransportFastLayout, the main screen waveseek_layout with the play/pause, track and category
+	     buttons -->
+	<declare-styleable name="TransportFastLayoutLP">
+		<!-- Default none. horizontal makes the view a member of the transport row: a horizontal row of views chained around
+		     a centered view. When the row doesn't fit the layout width, all members shrink by the same factor, each not below
+		     its layout_fitMinSize (or layout_minWidth, or the android:minWidth of a button or text view). The members'
+		     layout_maxWidth/layout_maxHeight stay the largest size, and the height shrinks with the width
+
+		     The supported row:
+		     - one or more centered members (no horizontal attach, layout_gravity with center_horizontal), e.g. play and pause
+		     - left side members: layout_attachRight to another member, right side members: layout_attachLeft to another member
+		     - non-members attached the same way to a member, e.g. the elapsed and duration labels next to play, keep their
+		       measured width and the members shrink to make room for them
+		     - at most 8 non-gone members and attached non-members
+
+		     The row is laid out with the members' layout_maxWidth/layout_maxHeight first, and laid out again with the
+		     shrunk sizes only when it doesn't fit. The fit is off (members keep their layout_maxWidth/layout_maxHeight)
+		     when any non-gone member, or a non-member attached to one, is outside this pattern: percent attaches, both
+		     horizontal or both vertical attaches, an attach to a view outside the row or to a gone one,
+		     layout_attachLeftToLeft/layout_attachRightToRight, layout_compensateScale, layout_offsets, layout_flexAxis,
+		     layout_consumeSpace, layout_gravityGroup, layout_forceGravityIfGone, layout_gravityTarget, or
+		     layout_matchDimension on a non-member. It's also off when any non-gone view of the layout has
+		     layout_consumeSpace horizontal
+
+		     Invisible members keep their place in the row and count. Use android:visibility="gone" to remove a view from the row
+		-->
+		<attr name="layout_fitGroup">
+			<enum name="none" value="0"/>
+			<enum name="horizontal" value="1"/>
+		</attr>
+
+		<!-- The width a layout_fitGroup member isn't shrunk below. Default 0 (only layout_minWidth applies) -->
+		<attr name="layout_fitMinSize" format="dimension"/>
+	</declare-styleable>
+
 
 
 </resources>

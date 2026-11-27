@@ -56,17 +56,26 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 		w:busId="@id/bus_data_cmd" w:msgId="@id/cmd_data_bookmark_now"
 	/>
 		
+	<!-- NOTE: Album Art and Share share a row, AAPage gives the full row to the one left visible -->
 	<com.maxmpz.widget.base.BusActionButton android:id="@+id/album_art"
-		style="?PopupMenuItem"
+		style="?PopupMenuItem50"
 		android:drawable="?album_art"
 
-		android:text="@string/album_art"
+		android:text="@string/album_art_short"
 
 		w:busId="@id/list" w:msgId="@id/cmd_list_select_aa_dialog"
 		w:clickDelay="@integer/activity_start_click_delay"
 	/>
-	<!-- arg1=1 (ARG_TRUE) => Info/Tags opens straight into the Audio Analysis. To re-enable, uncomment it and switch Album Art
-	     to ?PopupMenuItem50 with @string/album_art_short: they share a row, AAPage gives the full row to the one left visible -->
+	<com.maxmpz.widget.base.BusActionButton android:id="@+id/share"
+		style="?PopupMenuItem50"
+		android:drawable="?share_24dp"
+
+		android:text="@string/share"
+		w:busId="@id/list" w:msgId="@id/cmd_list_share"
+		w:clickDelay="@integer/activity_start_click_delay"
+	/>
+	<!-- arg1=1 (ARG_TRUE) => Info/Tags opens straight into the Audio Analysis. To re-enable, uncomment it: AAPage gives it its
+	     own full row under Album Art and Share -->
 	<!--
 	<com.maxmpz.widget.base.BusActionButton android:id="@+id/analysis"
 		style="?PopupMenuItem50"
