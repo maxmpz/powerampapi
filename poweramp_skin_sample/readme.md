@@ -23,6 +23,9 @@
 
 ### Recent Changes
 
+##### Build 1038
+- Poweramp no longer recreates the main screen over and over when a skin's Blended styles don't match the window shape
+
 ##### Build 1037
 
 ###### Blended Lists
@@ -35,7 +38,6 @@
 
 ###### Blended in skins
 
-- Poweramp no longer recreates the main screen over and over when a skin's Blended styles don't match the window shape
 - On Android 7 and later, Poweramp uses the portrait resources for landscape windows narrower than 1.4:1 (split screen,
   foldable inner screens, 4:3 tablets), so the skin's portrait Blended style applies there too. Before Android 7 a
   landscape 4:3 tablet still gets the skin's `values-land` styles
