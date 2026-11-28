@@ -375,8 +375,9 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 	
 	<include android:layout="@layout/merge_navbar"/>
 	
-	<!-- NOTE: loaded once and never unloaded. NOTE: TopNavHelper assumes vis panel is loaded via behavior, otherwise change vis_panel_faded_alpha logic there -->
-	<com.maxmpz.widget.base.LoadableBehavior style="@style/vis_panel_loadable_beahvior"/>
+	<!-- NOTE: loaded once and never unloaded, not loaded at all with OptionHideVisPanel. NOTE: TopNavHelper assumes vis panel is loaded
+	     via behavior, otherwise change vis_panel_faded_alpha logic there -->
+	<com.maxmpz.widget.base.LoadableBehavior style="?VisPanelLoadableBehavior"/>
 	
 	<!-- Putting indexer popup view above possible selection menus but below navbar (so we hiding it with our shade) -->
 	<com.maxmpz.widget.list.ListIndexerPopupView

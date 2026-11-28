@@ -65,6 +65,9 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 		<!-- Applied (over main theme style) when hide lyrics button option is enabled -->
 		<attr name="OptionHideLyricsButton" format="reference"/>
 
+		<!-- Applied (over main theme style) when Show Top Visualization Panel option is disabled -->
+		<attr name="OptionHideVisPanel" format="reference"/>
+
 		<!-- Applied (over main theme style) when Keep Aspect Ratio option is enabled -->
 		<attr name="OptionAAKeepAspect" format="reference"/>
 		

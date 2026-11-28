@@ -638,6 +638,8 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 		<!-- Vis -->
 		<attr name="VisPanelContainer" format="reference"/>
 		<attr name="PeqVisPanelContainer" format="reference"/>
+		<!-- Style for the LoadableBehavior loading the top vis panel. OptionHideVisPanel replaces it with a never loading one -->
+		<attr name="VisPanelLoadableBehavior" format="reference"/>
 		<attr name="VisPanelShim" format="reference"/>
 		<attr name="VisPanelFrame" format="reference"/>
 		<attr name="VisCloseButton" format="reference"/>

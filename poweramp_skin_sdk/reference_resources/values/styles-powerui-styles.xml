@@ -760,6 +760,10 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 		
 		<item name="VisPanelContainer">@style/VisPanelContainer</item>
 		<!-- Also see PeqVisPanelContainer in styles-peq.xml -->
+		<!-- NOTE: the defaults for OptionHideVisPanel attrs are here, as these are applied w/o override for any skin, after the options -->
+		<item name="VisPanelLoadableBehavior">@style/vis_panel_loadable_beahvior</item>
+		<item name="CcButton_MainUI_vis_marginTop">@dimen/CcButton_MainUI_vis_marginTop</item>
+		<item name="CcButton_MainUIButton_vis_marginTop">@dimen/CcButton_MainUIButton_vis_marginTop</item>
 		<item name="VisPanelShim">@style/VisPanelShim</item>
 		<item name="VisPanelFrame">@style/VisPanelFrame</item>
 		<item name="VisCloseButton">@style/VisCloseButton</item>

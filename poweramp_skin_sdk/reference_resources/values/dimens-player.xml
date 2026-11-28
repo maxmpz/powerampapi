@@ -150,4 +150,10 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 	<dimen name="edit_buttons_cont_height">120dp</dimen>
+
+	<!-- Main screen Chromecast button top margins. *_vis_* are the vis scenes ones, below the top vis panel, see OptionHideVisPanel -->
+	<dimen name="CcButton_MainUI_marginTop">12dp</dimen>
+	<dimen name="CcButton_MainUI_vis_marginTop">58dp</dimen>
+	<dimen name="CcButton_MainUIButton_marginTop">18dp</dimen>
+	<dimen name="CcButton_MainUIButton_vis_marginTop">62dp</dimen>
 </resources>

@@ -224,6 +224,9 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 	<attr name="CcButton_MainUI_scenes_vis_w_ui" format="reference"/>
 	<attr name="CcButton_MainUI_scenes_invisible" format="reference"/>
 	<attr name="CcButton_MainUI_scene_vis" format="reference"/>
+	<!-- Top margin of the main screen Chromecast button in the vis scenes, below the top vis panel. Also used in OptionHideVisPanel -->
+	<attr name="CcButton_MainUI_vis_marginTop" format="dimension"/>
+	<attr name="CcButton_MainUIButton_vis_marginTop" format="dimension"/>
 		
 	<!-- This depends on theme opts, e.g. this may be different for Alt + PlainSeekbar vs just PlainSeekbar -->
 	<attr name="PlainSeekbar_buttons_offset" format="dimension"/>

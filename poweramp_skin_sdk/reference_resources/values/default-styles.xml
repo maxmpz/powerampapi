@@ -58,6 +58,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 		<item name="OptionHeaderMeta">@style/OptionHeaderMeta</item>
 		<item name="OptionHideMenu">@style/OptionHideMenu</item>
 		<item name="OptionHideLyricsButton">@style/OptionHideLyricsButton</item>
+		<item name="OptionHideVisPanel">@style/OptionHideVisPanel</item>
 		<item name="OptionAAKeepAspect">@style/OptionAAKeepAspect</item>
 		<item name="OptionAACrop">@style/OptionAACrop</item>
 		<item name="OptionEquFRSRounded">@style/OptionEquFRSRounded_Light</item>

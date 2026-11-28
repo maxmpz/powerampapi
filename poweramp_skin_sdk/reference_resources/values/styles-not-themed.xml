@@ -50,6 +50,11 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 		<item name="insertAt">thisPosition</item>
 		<item name="unload">never</item>
 	</style>
+	<!-- Used by OptionHideVisPanel. Never loads as there is no loadForScene. android:layout is still required by LoadableBehavior -->
+	<style name="vis_panel_loadable_beahvior_none">
+		<item name="android:id">@+id/vis_panel_loadable_beahvior</item>
+		<item name="android:layout">@layout/merge_vis_panel</item>
+	</style>
 
 	<style name="behavior_subaabuttons_edit">
 		<item name="android:layout">@layout/merge_subaabuttons_edit</item>

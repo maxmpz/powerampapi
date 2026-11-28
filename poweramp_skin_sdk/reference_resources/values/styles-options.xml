@@ -105,6 +105,13 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 	<style name="OptionHideLyricsButton">
 		<item name="ItemTrackLyrics_scene_aa_visibility">gone</item>
 	</style>
+
+	<!-- The vis panel is never loaded, CC button keeps the playing scene top margin in the vis scenes -->
+	<style name="OptionHideVisPanel">
+		<item name="VisPanelLoadableBehavior">@style/vis_panel_loadable_beahvior_none</item>
+		<item name="CcButton_MainUI_vis_marginTop">@dimen/CcButton_MainUI_marginTop</item>
+		<item name="CcButton_MainUIButton_vis_marginTop">@dimen/CcButton_MainUIButton_marginTop</item>
+	</style>
 	
 	<style name="OptionAAKeepAspect">
 		<item name="AAImage_scaleType">fitCenter</item>
