@@ -548,7 +548,7 @@ public final class PowerampAPI {
 		 content://com.maxmpz.audioplayer.data/playlists/#/files/#
 		 content://com.maxmpz.audioplayer.data/playlists/files
 
-		 - Search
+		 - Search (ContentResolver.query is unsupported for this URI)
 		 content://com.maxmpz.audioplayer.data/search?flt=search string
 
 		 - Equalizer Presets
