@@ -1,11 +1,10 @@
 plugins {
     alias(libs.plugins.agp.library)
-    alias(libs.plugins.kotlin.android)
 }
 
 android {
     namespace 'com.maxmpz.powerampapilib'
-    compileSdkVersion COMPILE_SDK
+    compileSdk = COMPILE_SDK
     buildToolsVersion = BUILD_TOOLS_VERSION
 
     defaultConfig {

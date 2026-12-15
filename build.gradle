@@ -1,7 +1,12 @@
+buildscript {
+    dependencies {
+        // AGP's built-in Kotlin compiles with the Kotlin Gradle plugin found here, newer than AGP's own dependency
+        classpath libs.kotlin.gradle.plugin
+    }
+}
 plugins {
     alias libs.plugins.agp.application apply false
     alias libs.plugins.agp.library apply false
-    alias libs.plugins.kotlin.android apply false
 }
 
 allprojects {
@@ -33,15 +38,12 @@ allprojects {
 
 subprojects {
     tasks.withType(org.jetbrains.kotlin.gradle.tasks.KotlinCompile).configureEach {
-        kotlin {
-            compilerOptions {
-                freeCompilerArgs = KOTLIN_COMPILER_ARGS
-                jvmTarget = KOTLIN_JVM_TARGET_COMPATIBILITY
-            }
-        }
+        // set, not addAll: the Poweramp build evaluates this script too, after its root added the same args
+        compilerOptions.freeCompilerArgs.set(KOTLIN_COMPILER_ARGS)
+        compilerOptions.jvmTarget.set(KOTLIN_JVM_TARGET_COMPATIBILITY)
     }
 }
 
 tasks.register('clean', Delete) {
-    delete layout.buildDir
+    delete layout.buildDirectory
 }

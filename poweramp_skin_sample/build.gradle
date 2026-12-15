@@ -1,6 +1,5 @@
 plugins {
     alias(libs.plugins.agp.application)
-    alias(libs.plugins.kotlin.android)
 }
 
 android {
@@ -52,10 +51,7 @@ android {
             println "WARNING: no stable-ids.txt specified"
         }
 
-        additionalParameters = params
-    }
-    kotlinOptions {
-        jvmTarget = '17'
+        additionalParameters.addAll(params)
     }
 }
 
