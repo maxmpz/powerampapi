@@ -594,8 +594,17 @@ public final class PowerampAPI {
 		public static final int SET_EQU_PRESET = 50;
 
 		/**
+		 * Applies the values to the default Graphic preset and selects it. What this preset had before is replaced, other presets don't change.<br>
+		 * The equalizer and tone aren't enabled by this command, see {@link #SET_EQU_ENABLED}<br><br>
+		 *
 		 * Extras:<br>
-		 * {@link #EXTRA_VALUE} - String - equalizer values,
+		 * {@link #EXTRA_VALUE} - String - equalizer values in format:<br>
+		 * <blockquote><code>bass=pos_float;treble=pos_float;31=float;62=float;....;16000=float;preamp=0.0 ... 2.0</code><br>
+		 * where float = -1.0 ... 1.0, pos_float = 0.0 ... 1.0</blockquote>
+		 * - bands are named by their frequency in Hz, or in kHz with K (<code>16K</code>)<br>
+		 * - at least one band is required, each frequency can be used just once, otherwise the command is ignored<br>
+		 * - the order doesn't matter, pairs which can't be parsed are skipped<br>
+		 * - if not specified, bass and treble are set to 0.0, preamp to 1.0 (0dB), and Poweramp bands between the given ones are interpolated
 		 * @see PowerampAPI#ACTION_EQU_CHANGED
 		 */
 		public static final int SET_EQU_STRING = 51;
@@ -984,8 +993,9 @@ public final class PowerampAPI {
 	 * {@code String name} - preset name. If no name extra exists, it's not a preset<br>
 	 * {@code long id} - preset id. If no id extra exists, it's not a preset<br>
 	 * {@code String value} - equalizer and tone values in format:<br>
-	 * <blockquote><code>bass=pos_float|treble=pos_float|31=float|62=float|....|16K=float|preamp=0.0 ... 2.0</code><br>
-	 * where float = -1.0 ... 1.0, pos_float = 0.0 ... 1.0</blockquote>
+	 * <blockquote><code>bass=pos_float;treble=pos_float;31=float;62=float;....;16000=float;preamp=0.0 ... 2.0</code><br>
+	 * where float = -1.0 ... 1.0, pos_float = 0.0 ... 1.0, bands are named by their frequency in Hz.<br>
+	 * For a parametric preset the value is JSON</blockquote>
 	 * {@code boolean equ} - true if equalizer bands are enabled<br>
 	 * {@code boolean tone} - true if tone bands are enabled<br>
 	 * {@code long ts} - timestamp of the event (System.currentTimeMillis())
