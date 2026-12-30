@@ -36,7 +36,8 @@ android {
 
     androidResources {
         def localProps = new Properties()
-        localProps.load(rootProject.file("local.properties").newDataInputStream())
+        def localPropsFile = rootProject.file("local.properties")
+        if(localPropsFile.exists()) localPropsFile.withInputStream { localProps.load(it) }
         def paResources = localProps['poweramp.apk'] ?: "Poweramp-build-1039-resources.zip"
         println "Using $paResources PA resources"
 
